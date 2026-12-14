@@ -1,6 +1,6 @@
 # evalvcr GitHub Action
 
-The standalone reference is `evalvcr/evalvcr-action@v0.2.1`. The same Action remains available from the main monorepo as `evalvcr/evalvcr@v0.2.1`.
+The standalone reference is `evalvcr/evalvcr-action@v0.3.0`. The same Action remains available from the main monorepo as `evalvcr/evalvcr@v0.2.1`.
 
 Deterministic cassette replay and evaluation with GitHub summaries, SARIF output, and optional PR comments. See [evalvcr](https://github.com/evalvcr/evalvcr).
 
@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: eval
-        uses: evalvcr/evalvcr-action@v0.2.1
+        uses: evalvcr/evalvcr-action@v0.3.0
         with:
           paths: ./evals
           mode: strict
